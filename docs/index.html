@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Parcours de TDO en audit et cartographie du système d'information, M1 ECYBSEC Rouen.">
+  <meta name="theme-color" content="#172554">
+  <title>Audit &amp; cartographie du SI — Parcours TDO</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Accueil du parcours">
+      <img src="assets/logo_ynov_campus_rvb.png" alt="Ynov Campus">
+      <span>M1 ECYBSEC <small>Rouen</small></span>
+    </a>
+    <span class="header-label">Parcours pédagogique · 5 missions</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">AUDIT &amp; CARTOGRAPHIE DU SI</p>
+      <h1>La clinique a besoin de vous.</h1>
+      <p class="hero-copy">Vous êtes une équipe d’auditeurs mandatée par la direction de la Clinique Les Tilleuls. Votre mission : comprendre le parcours patient, vérifier le SI dans un laboratoire autorisé, puis présenter des constats étayés et des actions utiles.</p>
+      <div class="hero-actions">
+        <a class="button button-light" href="#missions">Démarrer les missions <span aria-hidden="true">↓</span></a>
+        <span class="hero-note">Travail en équipe · données fictives · preuves avant conclusions</span>
+      </div>
+      <div class="hero-stats" aria-label="Résumé du parcours">
+        <div><strong>5</strong><span>missions</span></div>
+        <div><strong>1</strong><span>fil rouge clinique</span></div>
+        <div><strong>0</strong><span>donnée réelle</span></div>
+      </div>
+    </section>
+
+    <section class="safety-callout" aria-labelledby="safety-title">
+      <div class="safety-icon" aria-hidden="true">!</div>
+      <div>
+        <h2 id="safety-title">Règle d’or de l’audit</h2>
+        <p>Les exercices de découverte réseau sont autorisés <strong>uniquement dans le laboratoire isolé 192.168.56.0/24</strong>. Aucun scan ou capture en dehors de ce périmètre. Utilisez exclusivement les données fictives préparées pour le cours.</p>
+      </div>
+    </section>
+
+    <section class="journey" aria-labelledby="journey-title">
+      <div class="section-heading">
+        <p class="eyebrow">LE FIL CONDUCTEUR</p>
+        <h2 id="journey-title">Construisez un dossier d’audit, mission après mission</h2>
+        <p>Chaque séance reprend les preuves de la précédente. Gardez vos productions : elles alimentent le dossier final remis à la direction.</p>
+      </div>
+      <div class="journey-line" aria-label="Étapes du parcours">
+        <span>Cadrer</span><i aria-hidden="true">→</i><span>Découvrir</span><i aria-hidden="true">→</i><span>Cartographier</span><i aria-hidden="true">→</i><span>Tracer les données</span><i aria-hidden="true">→</i><span>Conseiller</span>
+      </div>
+      <p class="progress-label"><span id="progress-text">0 mission validée</span><span id="progress-count">0 / 5</span></p>
+      <div class="progress-track" role="progressbar" aria-label="Progression des missions" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><span id="progress-fill"></span></div>
+    </section>
+
+    <section id="missions" class="missions" aria-labelledby="missions-title">
+      <div class="section-heading">
+        <p class="eyebrow">VOTRE CARNET DE MISSION</p>
+        <h2 id="missions-title">Choisissez une étape</h2>
+        <p>Ouvrez une mission pour voir le défi, les rôles, les livrables et la fiche imprimable.</p>
+      </div>
+      <div class="mission-grid">
+        <a class="mission-card" href="seances/tdo-01-cadrage.html">
+          <span class="mission-number">01</span><span class="mission-tag">Comprendre</span>
+          <h3>Cadrage &amp; audit métier</h3><p>Qui fait quoi ? Quel processus ne doit pas s’arrêter ?</p>
+          <span class="card-footer">Note de cadrage · RACI · processus <b aria-hidden="true">→</b></span>
+        </a>
+        <a class="mission-card" href="seances/tdo-02-inventaire.html">
+          <span class="mission-number">02</span><span class="mission-tag">Vérifier</span>
+          <h3>Inventaire du laboratoire</h3><p>Un vieux serveur est inconnu : que pouvez-vous prouver ?</p>
+          <span class="card-footer">Inventaire sourcé · écarts <b aria-hidden="true">→</b></span>
+        </a>
+        <a class="mission-card" href="seances/tdo-03-cartographie.html">
+          <span class="mission-number">03</span><span class="mission-tag">Relier</span>
+          <h3>Cartographie &amp; dépendances</h3><p>Suivez les effets d’une panne jusqu’au métier.</p>
+          <span class="card-footer">Vues SI · matrice · scénarios <b aria-hidden="true">→</b></span>
+        </a>
+        <a class="mission-card" href="seances/tdo-04-donnees.html">
+          <span class="mission-number">04</span><span class="mission-tag">Protéger</span>
+          <h3>Données sensibles</h3><p>Suivez les résultats de santé et leurs copies.</p>
+          <span class="card-footer">Données · accès · flux <b aria-hidden="true">→</b></span>
+        </a>
+        <a class="mission-card mission-card-final" href="seances/tdo-05-restitution.html">
+          <span class="mission-number">05</span><span class="mission-tag">Décider</span>
+          <h3>Conseil à la direction</h3><p>Trois actions prioritaires, justifiées par les preuves.</p>
+          <span class="card-footer">Dossier final · soutenance <b aria-hidden="true">→</b></span>
+        </a>
+      </div>
+      <button class="reset-progress" id="reset-progress" type="button">Réinitialiser ma progression sur cet appareil</button>
+    </section>
+
+    <section class="team-callout">
+      <div>
+        <p class="eyebrow">MODE ÉQUIPE</p>
+        <h2>Un bon audit est une enquête collective.</h2>
+        <p>Répartissez les rôles, consignez les sources et signalez ce qui reste à confirmer. Un fait déclaré n’est pas automatiquement une preuve vérifiée.</p>
+      </div>
+      <div class="team-pills"><span>Chef de mission</span><span>Analyste</span><span>Relecteur</span><span>Rapporteur</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Audit &amp; cartographie du SI · M1 ECYBSEC Rouen</span>
+    <span>Cas fictif — ne pas utiliser de données réelles</span>
+  </footer>
+</body>
+</html>

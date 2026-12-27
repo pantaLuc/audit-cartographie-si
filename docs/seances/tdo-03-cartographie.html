@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mission 3 : cartographier les vues et dépendances du SI.">
+  <title>Mission 3 — Cartographie &amp; dépendances</title>
+  <link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="../index.html"><img src="../assets/logo_ynov_campus_rvb.png" alt="Ynov Campus"><span>M1 ECYBSEC <small>Rouen</small></span></a><span class="header-label">Mission 3 / 5</span></header>
+  <main>
+    <section class="page-hero">
+      <p class="breadcrumb"><a href="../index.html">Accueil</a> / Mission 3</p><p class="eyebrow">MISSION 03 · RELIER</p>
+      <h1>Cartographie &amp; dépendances</h1>
+      <p class="hero-copy">La direction demande ce qui se passerait si un composant clé tombait. Transformez l’inventaire en vues adaptées aux questions métier et techniques.</p>
+      <div class="mission-meta"><span>Vues en équipe</span><span>Scénarios de panne</span><span>Livrable : dépendances</span></div>
+    </section>
+    <div class="content-grid">
+      <section class="content-card challenge-card">
+        <h2>Votre défi : suivre l’effet domino</h2><p>Le dossier patient ralentit pendant une prise en charge. Montrez comment une panne de base de données ou d’annuaire pourrait se propager jusqu’au processus métier, sans transformer une hypothèse en fait vérifié.</p>
+        <h3>À faire</h3><ol class="steps"><li>Dessiner une vue applicative avec les flux connus.</li><li>Construire une vue réseau logique.</li><li>Représenter l’écosystème et les prestataires.</li><li>Montrer les comptes privilégiés et les chemins d’administration.</li><li>Créer une matrice processus → application → serveur.</li><li>Simuler les pannes de SRV-AD et SRV-DB, puis faire relire les vues par une autre équipe.</li></ol>
+        <h3>Répartissez les rôles</h3><div class="roles"><span>Architecte métier</span><span>Architecte technique</span><span>Responsable continuité</span><span>Relecteur</span></div>
+        <h3>Livrables</h3><ul class="deliverable-list"><li>Vues applicative, réseau, écosystème et administration</li><li>Matrice des flux et dépendances</li><li>Deux scénarios d’indisponibilité</li><li>Liste d’hypothèses à vérifier</li></ul>
+        <div class="hint-box"><strong>Indice :</strong> le dossier relie SRV-APP au dossier patient et SRV-DB à PostgreSQL. SRV-AD fournit annuaire, DNS et DHCP ; validez quelles applications en dépendent avant de conclure.</div>
+      </section>
+      <aside class="content-card">
+        <h2>Test de relecture</h2><ul class="check-list"><li>Chaque vue répond à une question.</li><li>Chaque flux a source et destination.</li><li>Le protocole est indiqué s’il est connu.</li><li>Causes techniques et effets métier sont séparés.</li><li>Les hypothèses sont marquées.</li></ul>
+        <label class="completion"><input type="checkbox" data-mission="3"><span>Mission terminée : les dépendances et impacts sont documentés.</span></label>
+        <div class="pdf-actions"><a class="button button-dark" href="../assets/tdo/tdo-03-cartographie.pdf" download>Télécharger la fiche PDF</a></div>
+      </aside>
+    </div>
+    <section class="content-card pdf-panel"><h2>Fiche à imprimer ou annoter</h2><iframe title="Fiche TDO 3 en PDF" src="../assets/tdo/tdo-03-cartographie.pdf"></iframe></section>
+    <nav class="page-nav"><a href="tdo-02-inventaire.html">← Mission précédente</a><a href="tdo-04-donnees.html">Mission suivante : données →</a></nav>
+  </main>
+  <footer class="site-footer"><span>Clinique Les Tilleuls · cas pédagogique fictif</span><span>Faits, déclarations et hypothèses doivent rester distincts</span></footer>
+</body>
+</html>
